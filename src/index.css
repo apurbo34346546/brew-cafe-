@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&family=Great+Vibes&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-script: "Great Vibes", cursive;
+
+  --color-cafe-cream: #FDFBF7;
+  --color-cafe-beige: #F5F1E9;
+  --color-cafe-brown: #4A3728;
+  --color-cafe-gold: #C5A059;
+  --color-cafe-pastel-pink: #F8E8E8;
+}
+
+@layer base {
+  body {
+    @apply bg-cafe-cream text-cafe-brown font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-sm border border-white/20 shadow-sm;
+}
+
+.btn-primary {
+  @apply px-6 py-2 bg-cafe-brown text-cafe-cream rounded-full hover:bg-cafe-gold transition-colors duration-300 font-medium;
+}
+
+.btn-secondary {
+  @apply px-6 py-2 border border-cafe-brown text-cafe-brown rounded-full hover:bg-cafe-brown hover:text-cafe-cream transition-all duration-300 font-medium;
+}
